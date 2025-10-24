@@ -1,0 +1,79 @@
+{
+  "title": "Nombrar Notas",
+  "author": "Óscar Cárdenas (DTI)",
+  "date": "1/10/22",
+  "langCodes": [
+    "es"
+  ],
+  "languages": {
+    "es": "español"
+  },
+  "areaCodes": [
+    "mus"
+  ],
+  "areas": {
+    "es": "Música"
+  },
+  "levelCodes": [
+    "BTX"
+  ],
+  "levels": {
+    "es": "Bachillerato (16-18)"
+  },
+  "description": {
+    "es": "Nombrar notas y determinar duraciones de figuras a partir de la indicación de compás."
+  },
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "nombrar_notas.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 2,
+  "mediaFiles": 34,
+  "totalSize": 516320,
+  "files": [
+    "1-_do5.png",
+    "1-_duracion_1.png",
+    "1-_duracion_10.png",
+    "1-_duracion_11.png",
+    "1-_duracion_12.png",
+    "1-_duracion_2.png",
+    "1-_duracion_3.png",
+    "1-_duracion_4.png",
+    "1-_duracion_5.png",
+    "1-_duracion_6.png",
+    "1-_duracion_7.png",
+    "1-_duracion_8.png",
+    "1-_duracion_9.png",
+    "10-_mi6.png",
+    "11-_fa6.png",
+    "12-_sol6.png",
+    "2-_re5.png",
+    "3-_mi5.png",
+    "4-_fa5.png",
+    "5-_sol5.png",
+    "6-_la5.png",
+    "7-_si5.png",
+    "8-_do6.png",
+    "9-_re6.png",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "nombrar_notas.jclic",
+    "nombrar_notas.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tono_correcto.mp3",
+    "tono_error.mp3",
+    "tono_final.mp3",
+    "tono_inicial.mp3",
+    "tono_seleccion.mp3"
+  ]
+}
